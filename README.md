@@ -1,40 +1,46 @@
-<!-- https://www.sitepoint.com/github-profile-readme/ -->
+<div align="center">
 
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-  
-  <div id="badges">
-    <a href="https://www.linkedin.com/in/phillippesantana/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="https://phillcode.io/" target="_blank"><img src="https://img.shields.io/badge/blog-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog"/></a>
-  </div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/phillippesantana/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@phillcode)
+
 </div>
 
-### 👨‍💻 About Me:
+```console
+$ whoami
+Phillippe Santana
+Backend engineer. TypeScript, Node.js, Postgres.
+Curitiba, Brazil (UTC−3). Remote, overlapping with the Americas.
 
-15 years as Software Engineer and Solutions Architect, I also have a strong experience in Leadership, Product Development and Project Management. Interested in: software architecture and development, excelent communication, people, personal development, playing guitar and travelling :)
+$ uptime
+17 years shipping SaaS, usually as the only engineer or the one leading a small team.
 
----
+$ cat ~/now.md
+Sole engineer at Kalama (formerly SMS Reminder), appointment reminders by text for small businesses.
+I own the platform end to end: Postgres, background jobs, provider failover, deploys, on-call.
 
-### 🛠️ Languages and Tools:
+$ ls ~/building
+resend-ledger/        Resend webhooks in, queryable state out, missed events recovered
+ai-led-engineering/   the agent skills I build with
+```
 
-[![My Skills](https://skillicons.dev/icons?i=nodejs,ts,js,jest,cs,dotnet,react,redux,mongodb,redis,aws,jquery,bootstrap,vscode)](https://skillicons.dev)
+### How I build
 
----
+Agents write the code; I own everything around it. That's the spec, the design, the skills that tell the models which patterns to use and which to avoid, and the evidence that it works. Every change gets adversarial reviews of the plan and the code, then unit, integration and end-to-end tests. Then an agent tests it by hand and brings back screenshots. I review at the level of decisions and evidence.
 
-### 🔥 My Stats:
+Vibe coding leaves the outcome to chance. This decides it up front, in specs and planning documents, and then checks that the code matches.
 
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=phillippelevidad)](https://git.io/streak-stats)
+### What I'm building
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=phillippelevidad)](https://github.com/anuraghazra/github-readme-stats)
+[Resend Ledger](https://github.com/phillippelevidad/resend-application) keeps a correct record of your Resend email events. Webhooks arrive twice, out of order, in bursts, and sometimes not at all. Ledger stores each one once, works out what's true about every email and recipient right now, and goes back for the events your endpoint missed. One contract sits behind a CLI, an SDK and an MCP server. It runs on AWS against a real Resend account, and I'm building it in the open, entirely with AI-led engineering, to show the method.
 
----
+TypeScript · Hono · Drizzle · Postgres · AWS CDK · Lambda · SQS
 
-### ✍️ Blog Posts:
+### Before this
 
-<!-- BLOG-POST-LIST:START -->
-- [Generative AI and the Age of Summaries](https://phillcode.hashnode.dev/generative-ai-and-the-age-of-summaries)
-- [JavaScript delete: How to Remove Properties from Objects](https://phillcode.hashnode.dev/javascript-delete)
-- [Node.js Streams for Efficient Data Processing At Scale](https://phillcode.hashnode.dev/nodejs-stream)
-- [Advanced Node.js Hacks: Boost Your Development Skillset](https://phillcode.hashnode.dev/advanced-nodejs)
-- [Mastering JavaScript unit tests with the RPG Combat Kata - Iteration Three](https://phillcode.hashnode.dev/javascript-unit-tests)
-<!-- BLOG-POST-LIST:END -->
+Co-founder and CTO of Ideia no Ar (2013 to 2023), a multi-tenant platform used by hundreds of small businesses. I hired and led a team of 9 and stayed hands-on. I also built the internal CLI our developers and support team used to create, deploy and update each client's isolated AWS environment, one at a time or all at once.
+
+I used to teach NestJS on YouTube, in Portuguese. The code from those videos is in the `phillcode-*` repos.
+
+### Stack
+
+[![Stack](https://go-skill-icons.vercel.app/api/icons?i=claude,ts,nodejs,nestjs,hono,postgres,drizzle,redis,aws,react)](https://github.com/LelouchFR/skill-icons)
