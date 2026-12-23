@@ -31,13 +31,13 @@ Vibe coding leaves the outcome to chance. This decides it up front, in specs and
 
 ### What I'm building
 
-[Resend Ledger](https://github.com/phillippelevidad/resend-application) keeps a correct record of your Resend email events. Webhooks arrive twice, out of order, in bursts, and sometimes not at all. Ledger stores each one once, works out what's true about every email and recipient right now, and goes back for the events your endpoint missed. One contract sits behind a CLI, an SDK and an MCP server. It runs on AWS against a real Resend account, and I'm building it in the open, entirely with AI-led engineering, to show the method.
+[Resend Ledger](https://github.com/phillippelevidad/resend-ledger) keeps a correct record of your Resend email events. Webhooks arrive twice, out of order, in bursts, and sometimes not at all. Ledger stores each one once, works out what's true about every email and recipient right now, and goes back for the events your endpoint missed. It has a CLI and an SDK; an MCP server is planned. It's a working proof of concept, tested on AWS against a real Resend account, and I'm building it in the open, entirely with AI-led engineering, to show the method.
 
 TypeScript · Hono · Drizzle · Postgres · AWS CDK · Lambda · SQS
 
 ### Before this
 
-Co-founder and CTO of Ideia no Ar (2013 to 2023), a multi-tenant platform used by hundreds of small businesses. I hired and led a team of 9 and stayed hands-on. I also built the internal CLI our developers and support team used to create, deploy and update each client's isolated AWS environment, one at a time or all at once.
+Co-founder and CTO of Ideia no Ar (2013 to 2023), a marketplace platform used by hundreds of small businesses. I hired and led a team of 9 and stayed hands-on.
 
 I used to teach NestJS on YouTube, in Portuguese. The code from those videos is in the `phillcode-*` repos.
 
