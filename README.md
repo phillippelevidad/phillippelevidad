@@ -43,4 +43,4 @@ I used to teach NestJS on YouTube, in Portuguese. The code from those videos is 
 
 ### Stack
 
-[![Stack](https://go-skill-icons.vercel.app/api/icons?i=claude,ts,nodejs,nestjs,hono,postgres,drizzle,redis,aws,react)](https://github.com/LelouchFR/skill-icons)
+TypeScript · Node.js · NestJS · Hono · Postgres · Drizzle · Redis · AWS · React · Claude
