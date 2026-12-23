@@ -43,4 +43,4 @@ I used to teach NestJS on YouTube, in Portuguese. The code from those videos is 
 
 ### Stack
 
-TypeScript · Node.js · NestJS · Hono · Postgres · Drizzle · Redis · AWS · React · Claude
+TypeScript · Node.js · NestJS · Postgres · Redis · AWS · React · Claude
